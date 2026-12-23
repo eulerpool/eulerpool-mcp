@@ -1,4 +1,6 @@
 # Eulerpool MCP Server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-eulerpool-eulerpool-mcp-1a83f63b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-eulerpool-eulerpool-mcp-1a83f63b)
+
 
 Financial data for AI agents. A hosted [Model Context Protocol](https://modelcontextprotocol.io) server exposing the [Eulerpool Financial Data API](https://eulerpool.com/developers) as 250+ tools: stocks, ETFs, funds, fundamentals, estimates, insider trades, 13F filings, congress trading, options flow, macro series (FRED, ECB, IMF, World Bank, Eurostat, OECD, BIS), crypto, FX and commodities.
 
